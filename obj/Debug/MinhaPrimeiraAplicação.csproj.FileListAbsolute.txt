@@ -1,0 +1,7 @@
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\bin\Debug\MinhaPrimeiraAplicação.exe.config
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\bin\Debug\MinhaPrimeiraAplicação.exe
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\bin\Debug\MinhaPrimeiraAplicação.pdb
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\obj\Debug\MinhaPrimeiraAplicação.csproj.AssemblyReference.cache
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\obj\Debug\MinhaPrimeiraAplicação.csproj.CoreCompileInputs.cache
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\obj\Debug\MinhaPrimeiraAplicação.exe
+C:\Users\Rafaela\source\repos\Treinamento\MinhaPrimeiraAplicação\obj\Debug\MinhaPrimeiraAplicação.pdb
